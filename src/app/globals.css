@@ -24,3 +24,11 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.nav-link {
+  @apply text-lg md:text-xl text-[#223614] hover:opacity-70 transition;
+}
+
+.mobile-link {
+  @apply text-xl text-[#223614] hover:opacity-70 transition;
+}
+
