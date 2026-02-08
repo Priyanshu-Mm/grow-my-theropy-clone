@@ -66,7 +66,7 @@ export default function FindSection() {
             <ul className="flex flex-col gap-4 text-[16px]">
               <li>
                 <a
-                  href="#home"
+                  href="/"
                   className="hover:opacity-70 transition underline underline-offset-4"
                 >
                   Home
@@ -75,7 +75,7 @@ export default function FindSection() {
 
               <li>
                 <a
-                  href="#contact"
+                  href="/contact"
                   className="hover:opacity-70 transition underline underline-offset-4"
                 >
                   Contact
@@ -84,7 +84,7 @@ export default function FindSection() {
 
               <li>
                 <a
-                  href="#blog"
+                  href="/blog"
                   className="hover:opacity-70 transition underline underline-offset-4"
                 >
                   Blog

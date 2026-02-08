@@ -88,6 +88,9 @@ export default function Navbar() {
         `}
       >
         <nav className="flex flex-col items-center gap-6 py-8 bg-[#FBF6F1]">
+          <Link href="/" onClick={() => setMenuOpen(false)} className="mobile-link">
+            Home
+          </Link>
           <Link href="/blog" onClick={() => setMenuOpen(false)} className="mobile-link">
             Blog
           </Link>
