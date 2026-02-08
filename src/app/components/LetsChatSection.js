@@ -57,7 +57,7 @@ export default function LetsChatSection() {
         </motion.div>
 
         {/* IMAGE PART */}
-        <div className="relative w-full lg:w-[60%] flex justify-end">
+        <div className="relative w-full lg:w-[60%] flex justify-center lg:justify-end">
           {/* BIG IMAGE */}
           <motion.img
             src="/about-flower-big.jpg"
@@ -86,7 +86,8 @@ export default function LetsChatSection() {
             className="
               absolute
               bottom-[-50px]
-              right-[-150px]
+              right-1/3 translate-x-1/2
+              lg:right-[-150px] lg:translate-x-0
               w-[200px] h-[200px]
               md:w-[240px] md:h-[240px]
               lg:w-[300px] lg:h-[300px]
